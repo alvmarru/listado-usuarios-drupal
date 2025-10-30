@@ -6,10 +6,6 @@ Como requisito principal, toda la funcionalidad debe implementarse mediante prog
 El listado de usuarios debe mostrar la siguiente información: nombre de usuario, nombre, primer apellido, segundo apellido y correo electrónico.
 Además, en la parte superior del listado se debe incorporar un formulario de búsqueda que permita filtrar los resultados por nombre, apellidos y correo electrónico.
 
-## Repositorio
-
-- Git: `https://github.com/alvmarru/listado-usuarios-drupal.git`
-
 ## Requisitos
 
 - Docker + Docker Compose
@@ -24,17 +20,12 @@ Además, en la parte superior del listado se debe incorporar un formulario de b�
 
 ## Módulo clave
 
-- Módulo custom: `listado_usuarios`
-  - Ruta de prueba: `/listado-usuarios`
-  - Filtros: nombre, apellidos, correo
-  - Tabla: nombre de usuario, nombre, apellido1, apellido2, correo
-  - AJAX: búsqueda y paginación sin recarga
-  - Servicio: simula POST a un API y devuelve JSON con usuarios de ejemplo
+- Módulo custom `listado_usuarios`, accesible en `/listado-usuarios`, con filtros (nombre, apellidos, email) y paginación AJAX.
 
 ## Estructura relevante
 
-- `web/modules/custom/listado_usuarios/` — Código del módulo
-- `BBDD/database.sql.gz` — Volcado comprimido de la base de datos
+- `web/modules/custom/listado_usuarios/`
+- `BBDD/database.sql.gz`
 
 ---
 
