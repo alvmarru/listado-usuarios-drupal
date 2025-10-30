@@ -1,0 +1,6 @@
+listado_usuarios.menu:
+  title: "Listado de usuarios"
+  description: "Listado de usuarios con AJAX"
+  route_name: listado_usuarios.list
+  menu_name: main
+  weight: 10

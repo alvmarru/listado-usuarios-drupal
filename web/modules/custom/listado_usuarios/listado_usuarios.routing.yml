@@ -1,0 +1,7 @@
+listado_usuarios.list:
+  path: "/listado-usuarios"
+  defaults:
+    _controller: '\Drupal\listado_usuarios\Controller\ListadoUsuariosPageController::page'
+    _title: "Listado de usuarios"
+  requirements:
+    _permission: "access content"

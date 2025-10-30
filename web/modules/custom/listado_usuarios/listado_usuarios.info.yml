@@ -1,0 +1,5 @@
+name: "Listado de usuarios"
+type: module
+description: "Listado de usuarios con filtros y paginación"
+core_version_requirement: ^11
+package: Custom

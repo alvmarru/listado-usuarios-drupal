@@ -1,0 +1,31 @@
+<?php
+
+/**
+ * @file
+ * Instalación y desinstalación del módulo listado_usuarios.
+ */
+
+use Drupal\Core\Config\ConfigFactoryInterface;
+
+/**
+ * Implementa hook_install().
+ */
+function listado_usuarios_install(): void {
+  /** @var \Drupal\Core\Config\ConfigFactoryInterface $config_factory */
+  $config_factory = \Drupal::configFactory();
+  $config_factory->getEditable('system.site')
+    ->set('page.front', '/listado-usuarios')
+    ->save();
+}
+
+/**
+ * Implementa hook_uninstall().
+ */
+function listado_usuarios_uninstall(): void {
+  /** @var \Drupal\Core\Config\ConfigFactoryInterface $config_factory */
+  $config_factory = \Drupal::configFactory();
+  $config_factory->getEditable('system.site')
+    ->clear('page.front')
+    ->save();
+}
+

@@ -1,0 +1,3 @@
+services:
+  listado_usuarios.api_client:
+    class: 'Drupal\listado_usuarios\Service\UserApiClient'
